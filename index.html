@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>0537 379 2929 | Kurye 54 | Sakarya VIP Kurye</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://googleapis.com" rel="stylesheet">
+
+    <style>
+      
+      body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: #060709;
+    
+    /* 🛠️ Sadece saf CSS ile üretilen, tarayıcı engeline takılmayan kurye yol çizgileri */
+    background-image: 
+        radial-gradient(circle at 80% 10%, rgba(37, 211, 102, 0.08) 0%, transparent 45%),
+        radial-gradient(circle at 10% 40%, rgba(58, 134, 255, 0.06) 0%, transparent 45%),
+        linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px), /* Yatay yollar */
+        linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px); /* Dikey yollar */
+    
+    /* Çizgilerin sıklık derecesi (60px genişliğinde kareler oluşturur) */
+    background-size: auto, auto, 60px 60px, 60px 60px;
+    background-repeat: no-repeat, no-repeat, repeat, repeat;
+    background-attachment: scroll, scroll, fixed, fixed; 
+
+    color: #ffffff;
+    text-align: center;
+    padding: 0 20px;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding-bottom: 160px;
+        }
+
+        /* HERO BÖLÜMÜ */
+        .hero {
+            padding: 80px 0 40px;
+        }
+
+        .brand-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: linear-gradient(90deg, rgba(37, 211, 102, 0.15), rgba(58, 134, 255, 0.15));
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            color: #25D366;
+            font-size: 11px;
+            font-weight: 700;
+            padding: 8px 18px;
+            border-radius: 100px;
+            margin-bottom: 24px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        h1 {
+            font-size: clamp(38px, 8vw, 64px);
+            font-weight: 800;
+            letter-spacing: -2px;
+            line-height: 1;
+            text-transform: uppercase;
+            background: linear-gradient(180deg, #ffffff 40%, #8b94a0 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 12px;
+        }
+
+        .subtitle {
+            opacity: 0.5;
+            font-size: clamp(15px, 4vw, 18px);
+            max-width: 500px;
+            margin: 0 auto 50px;
+            line-height: 1.6;
+            font-weight: 300;
+        }
+
+/* Akan Yazı Dış Kapsayıcı */
+.ilce-kaydirici-kapsayici {
+    width: 100%;
+    overflow: hidden; /* Ekrandan taşan ilçeleri gizler */
+    white-space: nowrap; /* Yazıların alt satıra geçmesini engeller */
+    padding: 10px 0;
+    margin: 15px 0 25px 0; /* Başlık ve altındaki elementlerle mesafe */
+    position: relative;
+}
+
+/* Yanlardan Hafif Karartma (Yazıların ekrandan yumuşakça kaybolması için) */
+.ilce-kaydirici-kapsayici::before,
+.ilce-kaydirici-kapsayici::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    width: 50px;
+    height: 100%;
+    z-index: 2;
+}
+.ilce-kaydirici-kapsayici::before {
+    left: 0;
+    background: linear-gradient(to right, #060709, transparent);
+}
+.ilce-kaydirici-kapsayici::after {
+    right: 0;
+    background: linear-gradient(to left, #060709, transparent);
+}
+
+/* Hareket Eden Esas Bant */
+.ilce-kaydirici-bant {
+    display: inline-block;
+    animation: ilceAkisAnimasyonu 25s linear infinite; /* 25 saniyede bir döner, hızı buradan değiştirebilirsiniz */
+}
+
+/* İlçelerin Yazı Stili */
+.ilce-kaydirici-bant span {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #25D366; /* Orijinal WhatsApp / Kurye Yeşili */
+    text-transform: uppercase;
+    padding: 0 20px; /* İlçelerin birbirleri arasındaki mesafe */
+    display: inline-block;
+    text-shadow: 0 0 8px rgba(37, 211, 102, 0.3); /* Hafif neon parlama efekti */
+}
+
+/* Sonsuz Döngü Animasyonu */
+@keyframes ilceAkisAnimasyonu {
+    0% {
+        transform: translateX(0%);
+    }
+    100% {
+        transform: translateX(-50%); /* Listenin tam ortasına gelince pürüzsüzce başa sarar */
+    }
+}
+
+
+        /* SANATSAL SEKSİYON BAŞLIKLARI */
+        .section-title {
+            font-size: 22px;
+            font-weight: 700;
+            margin: 60px 0 24px 0;
+            letter-spacing: -0.5px;
+            color: #f1f2f4;
+            text-align: left;
+            border-left: 3px solid #25D366;
+            padding-left: 12px;
+        }
+
+        /* FİYAT KARTLARI */
+        .price-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 16px;
+        }
+
+        .price-card {
+            padding: 26px;
+            border-radius: 24px;
+            background: rgba(22, 24, 29, 0.4);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.03);
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            text-align: left;
+            transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .price-card:hover {
+            transform: translateY(-5px);
+            background: rgba(22, 24, 29, 0.7);
+            border-color: rgba(37, 211, 102, 0.3);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.7);
+        }
+
+        .price-card .km {
+            font-size: 11px;
+            font-weight: 700;
+            color: #25D366;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 6px;
+        }
+
+        .price-card .title {
+            font-size: 18px;
+            font-weight: 600;
+            color: #f1f2f4;
+            margin-bottom: 14px;
+        }
+
+        .price-card b {
+            font-size: 28px;
+            color: #ffffff;
+            font-weight: 800;
+            margin-top: auto;
+        }
+
+        .price-card.offer b {
+            font-size: 13px;
+            background: #ffffff;
+            color: #000000;
+            padding: 8px 16px;
+            border-radius: 12px;
+            font-weight: 700;
+        }
+
+        /* ÖNERİ 2: SİPARİŞ SÜRECİ (TIMELINE) */
+        .timeline {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            position: relative;
+            text-align: left;
+            padding-left: 20px;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 5px; top: 10px; bottom: 10px;
+            width: 2px;
+            background: linear-gradient(180deg, #3a86ff, #25D366);
+            opacity: 0.3;
+        }
+
+        .timeline-item {
+            position: relative;
+            padding-left: 20px;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -20px; top: 6px;
+            width: 10px; height: 10px;
+            border-radius: 50%;
+            background: #25D366;
+            box-shadow: 0 0 10px #25D366;
+        }
+
+        .timeline-item h3 { font-size: 16px; color: #f1f2f4; margin-bottom: 4px; }
+        .timeline-item p { font-size: 14px; color: #929aa5; line-height: 1.4; }
+
+        /* ÖNERİ 3: MÜŞTERİ YORUMLARI */
+        /* Yorumları Yan Yana Sıralayan ve Taşmayı Kaydıran Kapsayıcı */
+.comments-grid {
+    display: flex; /* Kartları yan yana dizer */
+    gap: 20px; /* Kartların arasındaki boşluk */
+    overflow-x: auto; /* Yatayda taşan kartları kaydırılabilir yapar */
+    scroll-snap-type: x mandatory; /* Kaydırırken kartların ekrana tam oturmasını sağlar */
+    padding: 15px 5px; /* Kartların alt bar için nefes alma alanı */
+    scrollbar-width: thin; /* Firefox için ince kaydırma çubuğu */
+    scrollbar-color: #25D366 #12141c; /* Firefox için çubuk rengi */
+}
+
+/* Yorum Kartlarının Genişlik ve Kayma Ayarları */
+.comment-card {
+    flex: 0 0 300px; /* Kartların daralmasını engeller, genişliğini 300px'e sabitler */
+    scroll-snap-align: start; /* Kaydırma bitince kartı başlangıç çizgisine hizalar */
+    box-sizing: border-box; /* Padding değerlerinin genişliği bozmasını engeller */
+    background-color: #12141c; /* Kartların koyu arka plan rengi */
+    border-radius: 8px; /* Kart köşelerini yuvarlar */
+    padding: 20px; /* Kart içi boşluk */
+}
+
+/* ⭐ Yıldızların Sarı Olması İçin */
+.stars {
+    color: #ffb400; /* Parlak sarı renk */
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+/* 👤 İsimlerin Kalın ve Beyaz Olması İçin */
+.user {
+    display: block; /* İsmi alt satıra tam oturtur */
+    color: #ffffff; /* Beyaz renk */
+    font-weight: bold; /* Kalın yazı (Bold) */
+    font-size: 15px;
+    margin-top: 15px;
+}
+
+/* 💬 Yorum Metninin Gri Rengi */
+.comment-card p {
+    color: #a0a5b5; /* Gri renk */
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* --- KAYDIRMA ÇUBUĞU TASARIMI (Chrome, Safari, Edge ve Opera için) --- */
+.comments-grid::-webkit-scrollbar {
+    height: 6px; /* Yatay kaydırma çubuğunun kalınlığı */
+}
+
+.comments-grid::-webkit-scrollbar-track {
+    background: #12141c; /* Kaydırma çubuğunun arkasındaki rayın rengi */
+    border-radius: 10px;
+}
+
+.comments-grid::-webkit-scrollbar-thumb {
+    background: #25D366; /* Kaydırma çubuğunun hareket eden parça rengi (Wp yeşili) */
+    border-radius: 10px;
+}
+
+/* Fare ile üzerine gelindiğinde kaydırma çubuğunun rengini değiştirir */
+.comments-grid::-webkit-scrollbar-thumb:hover {
+    background: #20ba5a; 
+}
+
+
+
+        /* ÖNERİ 4: SIKÇA SORULAN SORULAR & KURUMSAL ARALIK */
+        .accordion {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            text-align: left;
+        }
+
+        .accordion-item {
+            border-radius: 16px;
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(255, 255, 255, 0.03);
+            overflow: hidden;
+        }
+
+        .accordion-header {
+            padding: 18px 22px;
+            font-size: 15px;
+            font-weight: 600;
+            color: #e1e3e6;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: background 0.3s, color 0.3s;
+        }
+
+        .accordion-header:hover {
+            background: rgba(255, 255, 255, 0.02);
+        }
+
+        .accordion-header::after { 
+            content: '+'; 
+            color: #25D366; 
+            font-size: 18px; 
+            transition: transform 0.3s ease;
+        }
+
+        /* Hata Düzeltmesi: Başlangıçta gizli ve akıcı açılış */
+        .accordion-content { 
+            max-height: 0;
+            overflow: hidden;
+            padding: 0 22px; 
+            font-size: 14px; 
+            line-height: 1.6; 
+            color: #929aa5; 
+            transition: max-height 0.3s ease, padding 0.3s ease;
+        }
+
+        /* Aktif Accordion Stilleri */
+        .accordion-item.active .accordion-header {
+            color: #25D366;
+        }
+
+        .accordion-item.active .accordion-header::after {
+            transform: rotate(45deg);
+        }
+
+        .accordion-item.active .accordion-content {
+            max-height: 500px; /* İçeriğe yetecek yükseklik limit alanı */
+            padding: 0 22px 20px 22px;
+        }
+
+        /* YÜZEN BUTONLAR */
+        .floating-menu {
+            position: fixed;
+            bottom: 35px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 16px;
+            z-index: 999;
+        }
+
+        .bottom-btn {
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 58px;
+            height: 58px;
+            border-radius: 50%;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+        }
+
+        .phone { background: #3a86ff; box-shadow: 0 12px 30px rgba(58, 134, 255, 0.35); color: white; }
+        .whatsapp { background: #25D366; box-shadow: 0 12px 30px rgba(37, 211, 102, 0.35); color: white; }
+        .instagram { background: #E1306C; box-shadow: 0 12px 30px rgba(225, 48, 108, 0.35); color: white; }
+        .facebook { background: #1877F2; box-shadow: 0 12px 30px rgba(24, 119, 242, 0.35); color: white; }
+
+        .bottom-btn:hover { transform: translateY(-8px) scale(1.1); }
+
+        .pulse-effect::after {
+            content: ''; position: absolute; width: 100%; height: 100%; border-radius: 50%;
+            left: 0; top: 0; box-shadow: 0 0 0 0 currentColor; opacity: 0.5;
+            animation: pulse-anim 2.5s infinite; pointer-events: none;
+        }
+
+        @keyframes pulse-anim {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 cubic-bezier(0.25, 1, 0.5, 1); opacity: 0.5; }
+            100% { transform: scale(1.4); box-shadow: 0 0 0 14px transparent; opacity: 0; }
+        }
+
+        .icon-svg { width: 22px; height: 22px; fill: currentColor; display: block; }
+
+        @media(min-width: 600px) {
+            .price-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    
+    <!-- HERO BÖLÜMÜ -->
+    <section class="hero">
+        <div class="brand-badge"><span>ACİL KURYE 54</span></div>
+        <h1>Sakarya Acil Kurye</h1>
+
+<!-- AKAN İLÇELER ALANI -->
+<div class="ilce-kaydirici-kapsayici">
+    <div class="ilce-kaydirici-bant">
+        <!-- İlçeler Listesi (Kusursuz döngü için 2 defa yazılmıştır, değiştirmeyin) -->
+        <span>•	ADAPAZARI </span>
+        <span>•	SERDİVAN </span>
+        <span>•	ERENLER </span>
+        <span>•	ARİFİYE </span>
+        <span>•	SAPANCA </span>
+        <span>•	AKYAZI </span>
+        <span>•	HENDEK </span>
+        <span>•	KARASU </span>
+        <span>•	GEYVE </span>
+        <span>• PAMUKOVA </span>
+        <span>•	FERİZLİ </span>
+        <span>•	KAYNARCA </span>
+        <span>•	SÖĞÜTLÜ </span>
+        <span>•	KOCAALİ </span>
+        <span>•	TARAKLI </span>
+        <span>•	KARAPÜRÇEK </span>
+        
+        <!-- Döngü Tekrarı -->
+        <span>•	ADAPAZARI </span>
+        <span>•	SERDİVAN </span>
+        <span>•	ERENLER </span>
+        <span>•	ARİFİYE </span>
+        <span>•	SAPANCA </span>
+        <span>•	AKYAZI </span>
+        <span>•	HENDEK </span>
+        <span>•	KARASU </span>
+        <span>•	GEYVE </span>
+        <span>• PAMUKOVA </span>
+        <span>•	FERİZLİ </span>
+        <span>•	KAYNARCA </span>
+        <span>•	SÖĞÜTLÜ </span>
+        <span>•	KOCAALİ </span>
+        <span>•	TARAKLI </span>
+        <span>•	KARAPÜRÇEK </span
+    </div>
+</div>
+
+        <div class="subtitle">Sakarya genelinde 7/24 motorlu kurye çözümleri.</div>
+
+        <!-- FİYAT LİSTESİ -->
+        <div class="price-grid">
+            <div class="price-card"><span class="km">0 - 5 KM</span><b>250 ₺</b></div>
+            <div class="price-card"><span class="km">5 - 10 KM</span><b>600 ₺</b></div>
+            <div class="price-card"><span class="km">10 - 20 KM</span><b>1000 ₺</b></div>
+            <div class="price-card"><span class="km">20+ KM</span><b>TEKLİF AL</b></div>
+        </div>
+    </section>
+
+    <!-- SİPARİŞ SÜRECİ -->
+    <h2 class="section-title">Süreç</h2>
+    <div class="timeline">
+        <div class="timeline-item">
+            <h3>1. Çağrı veya Mesaj</h3>
+            <p>Alt kısımdaki butonlardan bizimle iletişime geçebilirsiniz.</p>
+        </div>
+        <div class="timeline-item">
+            <h3>2. Adresten Alım</h3>
+            <p>En yakın kuryemiz 15-30 dakika içerisinde adresinizden paketinizi teslim alır.</p>
+        </div>
+        <div class="timeline-item">
+            <h3>3. Jet Teslimat</h3>
+            <p>Paketiniz güvenli kapalı haznelerde doğrudan alıcıya doğru yola çıkar ve ulaştığında size bilgi verilir.</p>
+        </div>
+    </div>
+
+    <!-- MÜŞTERİ YORUMLARI -->
+    <h2 class="section-title">Müşteri Yorumları</h2>
+    <div class="comments-grid">
+        <div class="comment-card">
+            <div class="stars">★★★★★</div>
+            <p>"Gece acil ilaç lazımdı, yarım saat sürmeden eczaneden alıp kapıma getirdiler. Sakarya'da böyle bir hizmet harika."</p>
+            <span class="user">Ahmet T.</span>
+        </div>
+        <div class="comment-card">
+            <div class="stars">★★★★★</div>
+            <p>"Firmamızın resmi evrak teslimatları için sürekli çalışıyoruz. Hem çok kibarlar hem de dakikler. Tavsiye ederim."</p>
+            <span class="user">Zeynep K. (Kurumsal Şirket)</span>
+        </div>
+	<div class="comment-card">
+            <div class="stars">★★★★★</div>
+            <p>"Firmamızın canlı hayvan teslimatlarında tercih ediyoruz. Tavsiye ederim."</p>
+            <span class="user">Bümyamin B. (Kurumsal Şirket)</span>
+        </div>
+	<div class="comment-card">
+            <div class="stars">★★★★★</div>
+            <p>"Yıllardır taksi yerine bu arkadaşlarla ulaşacağım yere gidiyorum. Merkezde trafikte sorun olmuyor. Tavsiye ederim."</p>
+            <span class="user">Enes D.</span>
+        </div>
+    </div>
+
+
+    <!-- SIKÇA SORULAN SORULAR -->
+    <h2 class="section-title">Sıkça Sorulan Sorular</h2>
+    <div class="accordion">
+        <div class="accordion-item">
+            <div class="accordion-header">Kötü hava şartlarında hizmet veriyor musunuz?</div>
+            <div class="accordion-content">Evet, kuryelerimiz özel korumalı kıyafet ve donanımlarla yağmurlu ve zorlu hava koşullarında da güvenli sürüş prensiplerine uyarak hizmet vermeye devam etmektedir.</div>
+        </div>
+        <div class="accordion-item">
+            <div class="accordion-header">Ne tür paketleri taşıyorsunuz?</div>
+            <div class="accordion-content">Medikal ürünler / ilaçlar, resmi evrak ve dökümanlar, koli, hediye, anahtar, e-ticaret paketleri gibi yasal sınırlar dahilindeki tüm taşınabilir boyutlardaki gönderileri taşıyoruz.</div>
+        </div>
+        <div class="accordion-item">
+            <div class="accordion-header">Kuryelerinizin deneyim ortalaması nedir?</div>
+            <div class="accordion-content">Kurye olarak çalışan personellerimizde aradığımız ilk kriter en az 5 yıllık deneyim, 18.05.2022 bu gün anlık deneyim ortalamamız 15 yıl.</div>
+        <div class="accordion-item">
+            <div class="accordion-header">Gece kurye çağırsak gelir mi?</div>
+            <div class="accordion-content">Firmamız 7 gün 24 saat hizmet vermektedir.</div>
+        </div>
+    </div>
+
+    <!-- HUKUKİ VE KURUMSAL BÖLÜMLER -->
+    <h2 class="section-title">Kurumsal Bilgiler & Politikalar</h2>
+    <div class="accordion">
+        <div class="accordion-item">
+            <div class="accordion-header">Hakkımızda</div>
+            <div class="accordion-content">Sakarya ve çevresinde hızlı, güvenli ve kesintisiz lojistik çözümleri sunmak amacıyla kurulan Kurye54, sektördeki deneyimi ve profesyonel ekibiyle 7 gün 24 saat hizmet vermektedir. Evrak, kritik ilaç, sipariş temini ve her türlü paket gönderiminizde zamanla yarışıyor, gönderilerinizi en güvenli şekilde alıcısına ulaştırıyoruz.Müşteri memnuniyetini her zaman ön planda tutarak; her bütçeye uygun fiyat tarifelerimiz ve mesafe gözetmeksizin sunduğumuz hızlı teslimat garantimizle Sakarya’nın en güvenilir kurye ağı konumundayız. "Zamanında ve Güvenli Taşımacılık" ilkesiyle çıktığımız bu yolda, bireysel ve kurumsal tüm gönderileriniz için günün her saati bir telefon uzağınızdayız.</div>
+        </div>
+        <div class="accordion-item">
+            <div class="accordion-header">Güvenlik ve Gizlilik Politikası</div>
+            <div class="accordion-content">Kurye54 olarak, müşterilerimizin ve web sitemizi ziyaret eden kullanıcıların kişisel verilerinin korunmasına, güvenliğine ve taşınan gönderilerin gizliliğine en üst düzeyde önem veriyoruz. Bu metin, hizmetlerimizden faydalanırken paylaştığınız bilgilerin nasıl işlendiğini, korunduğunu ve gönderi gizliliğine dair esaslarımızı açıklamaktadır.1. Gönderi ve Teslimat Gizliliğiİçerik Gizliliği: Firmamız aracılığıyla taşıtılan tüm evrak, ilaç, paket ve özel gönderilerin içeriği tamamen gizli tutulur. Kuryelerimiz dahil olmak üzere, yasal zorunluluklar haricinde hiçbir üçüncü şahıs gönderi içeriği hakkında bilgilendirilmez.Güvenli Taşıma: Özel ve acil gönderileriniz, teslim alındığı andan teslim edildiği ana kadar dışarıdan müdahaleye kapalı, korunaklı ve güvenli bir şekilde taşınır.2. Toplanan Kişisel VerilerHizmet taleplerinizi karşılayabilmek, teslimatları doğru adreslere ulaştırabilmek ve sizinle iletişim kurabilmek adına aşağıdaki bilgileri işliyoruz:Adınız, soyadınız ve iletişim bilgileriniz (telefon numarası, e-posta adresi).Gönderici ve alıcıya ait açık adres bilgileri.Hizmet kalitesini artırmak adına web sitemiz üzerinden yapılan form başvuruları ve çağrı merkezi kayıtları.3. Verilerin Kullanım Amacı ve Üçüncü Kişilerle PaylaşımıToplanan kişisel verileriniz; yalnızca kurye operasyonlarının yürütülmesi, faturalandırma süreçleri ve size daha iyi hizmet sunulabilmesi amacıyla kullanılır. Kurye54, kullanıcılarına ait kişisel bilgileri yasal zorunluluklar (emniyet, adli makamlar vb.) haricinde hiçbir şekilde ticari amaçla üçüncü taraflara satmaz, kiralamaz veya paylaşmaz.4. Bilgi GüvenliğiWeb sitemiz ve iletişim kanallarımız üzerinden bizimle paylaştığınız veriler, yetkisiz erişimlere, kayıplara ve kötüye kullanıma karşı teknolojik altyapımızla korunmaktadır. Sistemlerimize erişim yalnızca yetkili personelimiz ile sınırlıdır.5. İletişim ve HaklarınızKişisel verilerinizin işlenmesiyle ilgili soru sormak, bilgilerinizi güncellemek veya silinmesini talep etmek için 0537 379 2929 numaralı hattımızdan bizimle doğrudan iletişime geçebilirsiniz.</div>
+        </div>
+        <div class="accordion-item">
+            <div class="accordion-header">KVKK Aydınlatma Metni</div>
+            <div class="accordion-content">Kurye54 olarak, 6698 sayılı Kişisel Verilerin Korunması Kanunu (“KVKK”) uyarınca, veri sorumlusu sıfatıyla, kişisel verilerinizin güvenliğine ve gizliliğine azami hassasiyet göstermekteyiz. Bu doğrultuda, kurye hizmetlerimizden faydalanan müşterilerimizin ve web sitemizi ziyaret eden kullanıcılarımızın kişisel verilerinin işlenme amaçları, hukuki sebepleri ve hakları hakkında sizleri bilgilendirmek isteriz.
+1. Kişisel Verilerin Toplanma Yöntemi ve Hukuki Sebebi ile Kişisel verileriniz; web sitemizdeki iletişim formları, çağrı merkezimiz, WhatsApp destek hattımız, telefon görüşmeleri veya fiziki ortamda kuryelerimiz aracılığıyla sözlü, yazılı veya elektronik ortamda toplanmaktadır.Söz konusu veriler, KVKK’nın 5. maddesinde belirtilen; "bir sözleşmenin kurulması veya ifasıyla doğrudan doğruya ilgili olması kaydıyla sözleşmenin taraflarına ait kişisel verilerin işlenmesinin gerekli olması", "veri sorumlusunun hukuki yükümlülüğünü yerine getirebilmesi" ve "ilgili kişinin temel hak ve özgürlüklerine zarar vermemek kaydıyla veri sorumlusunun meşru menfaatleri için veri işlenmesinin zorunlu olması" hukuki sebeplerine dayanarak işlenmektedir.
+2. İşlenen Kişisel Verileriniz ve İşlenme Amaçları Kurye ve lojistik faaliyetlerimizin yürütülebilmesi amacıyla aşağıdaki verileriniz işlenmektedir:
+Kimlik Bilgileri: Adınız ve soyadınız. İletişim Bilgileri: Telefon numaranız, e-posta adresiniz, gönderici ve alıcıya ait açık adres bilgileri. Finansal Bilgiler: Fatura kesilmesi durumunda fatura ve vergi bilgileri. Bu kişisel verileriniz; acil kurye, ilaç, evrak ve paket taşımacılığı hizmetlerinin kusursuz şekilde ifa edilmesi, teslimat süreçlerinin planlanması, alıcı ve gönderici ile iletişim kurulması, finans ve muhasebe işlerinin takibi ile doğabilecek hukuki uyuşmazlıklarda delil teşkil etmesi amaçlarıyla sınırlı olarak işlenir.
+3. İşlenen Kişisel Verilerin Kimlere ve Hangi Amaçla Aktarılabileceği Kişisel verileriniz, üçüncü kişilerin ticari amaçlarına kesinlikle konu edilmez. Toplanan verileriniz; yalnızca hizmetin ifası (teslimatın gerçekleştirilmesi), yasal yükümlülüklerin yerine getirilmesi ve şirketimizin meşru menfaatlerinin korunması amaçlarıyla;Yetkili kamu kurum ve kuruluşlarına (talep halinde adli makamlar, emniyet güçleri vb.),Hukuki süreçlerin takibi için şirket avukatlarımıza ve danışmanlarımıza,Mali yükümlülüklerin yerine getirilmesi amacıyla mali müşavirimize KVKK’nın 8. ve 9. maddelerinde belirtilen kişisel veri işleme şartları ve amaçları çerçevesinde aktarılabilecektir.
+4. Kişisel Veri Sahibinin KVKK Madde 11 Kapsamındaki Hakları Kanun’un 11. maddesi uyarınca, şirketimize başvurarak kişisel verilerinizin;İşlenip işlenmediğini öğrenme, işlenmişse buna ilişkin bilgi talep etme, İşlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenme, Yurt içinde veya yurt dışında aktarıldığı üçüncü kişileri bilme, Eksik veya yanlış işlenmişse düzeltilmesini isteme, KVKK’nın 7. maddesinde öngörülen şartlar çerçevesinde silinmesini veya yok edilmesini isteme, Aktarıldığı üçüncü kişilere bu düzeltme, silme veya yok edilme işlemlerinin bildirilmesini isteme, Otomatik sistemler vasıtasıyla analiz edilmesi suretiyle aleyhinize bir sonucun ortaya çıkmasına itiraz etme, Kanuna aykırı olarak işlenmesi sebebiyle zarara uğramanız halinde zararın giderilmesini talep etme haklarına sahipsiniz.
+5. Veri Sorumlusuna Başvuru Yukarıda belirtilen haklarınızı kullanmak için taleplerinizi içeren başvurunuzu; yazılı olarak e-posta adresine [54expressskurye@gmail.com] iletebilirsiniz. Başvurunuz, talebin niteliğine göre en geç 30 (otuz) gün içinde ücretsiz olarak sonuçlandırılacaktır.</div>
+        </div>
+    </div>
+
+</div>
+
+<!-- YÜZEN KURYE AKSİYON MENÜSÜ -->
+<div class="floating-menu">
+    <a href="tel:+905373792929" class="bottom-btn phone pulse-effect" aria-label="Ara">
+        <svg class="icon-svg" viewBox="0 0 24 24"><path d="M6.62 10.79a15.15 15.15 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.27c1.12.37 2.33.57 3.57.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.26 1.02l-2.2 2.2z"/></svg>
+    </a>
+  <a href="https://wa.me" target="_blank" class="bottom-btn whatsapp pulse-effect" aria-label="WhatsApp">
+    <svg class="icon-svg" viewBox="0 0 40 40" width="40" height="40" xmlns="http://w3.org">
+        <!-- Orijinal WhatsApp Yeşili Arka Plan Dairesi -->
+        <circle cx="20" cy="20" r="20" fill="#25D366"/>
+        <!-- Beyaz Renkli WhatsApp Logosu -->
+        <path fill="#FFFFFF" d="M20 9c-6.07 0-11 4.93-11 11 0 1.94.51 3.83 1.47 5.5l-1.56 5.7 5.83-1.53c1.61.88 3.42 1.34 5.26 1.34 6.07 0 11-4.93 11-11 0-2.94-1.15-5.71-3.22-7.78A10.92 10.92 0 0 0 20 9zm6.48 15.56c-.27.75-1.34 1.38-1.87 1.44-1.42.18-3.33-.5-6.21-1.7-3.69-1.54-6.04-5.31-6.23-5.56-.18-.26-1.46-1.93-1.46-3.69 0-1.75.91-2.61 1.24-2.95.27-.28.7-.41 1.1-.41.13 0 .26 0 .37.01.32.01.49.03.7.53.27.64.9 2.2.98 2.36.08.16.13.34.02.56-.11.21-.23.36-.41.58-.18.21-.38.47-.53.62-.18.18-.37.38-.16.74.21.36.93 1.54 2 2.5 1.39 1.24 2.56 1.62 2.92 1.81.37.18.58.14.8-.1.22-.26.97-1.13 1.22-1.52.26-.39.52-.32.88-.19.37.13 2.34 1.11 2.74 1.31.4.2.67.3.77.47.1.17.1.97-.17 1.72z"/>
+    </svg>
+</a>
+
+    </a>
+    <a href="https://www.instagram.com/kurye54_/" target="_blank" class="bottom-btn instagram pulse-effect" aria-label="Instagram">
+        <svg class="icon-svg" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+<a/>
+</div>
+
+<!-- Hata Düzeltme Betiği: Accordion Tıklama İşlevi -->
+<script>
+    document.querySelectorAll('.accordion-header').forEach(header => {
+        header.addEventListener('click', () => {
+            const item = header.parentElement;
+            const isActive = item.classList.contains('active');
+            
+            // Diğer açık olan panelleri kapatır (UX standardı)
+            document.querySelectorAll('.accordion-item').forEach(i => i.classList.remove('active'));
+            
+            // Eğer tıklanan zaten açık değilse onu açar
+            if (!isActive) {
+                item.classList.add('active');
+            }
+        });
+    });
+</script>
+
+</body>
+</html>
